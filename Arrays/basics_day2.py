@@ -27,7 +27,7 @@ for i in range(len(arr_2)):
 print(best_2)
 print()
 
-#using function :  
+#using function :  leetcode - Best Time to Buy and Sell Stock
 def maxProfit(prices):
     low = prices[0]
     best_new =0
@@ -41,3 +41,28 @@ def maxProfit(prices):
     return best_new
 print(maxProfit([7, 1, 5, 3, 6, 4]))
 print(maxProfit([7, 6, 4, 3, 1])) 
+print()
+
+#Contains Dulicate : Brute Force
+def containsDuplicate(nums):
+    for i in range(len(nums)):
+        for j in range(i + 1, len(nums)):
+            if nums[i] == nums[j]:
+                return True
+    return False
+
+print(containsDuplicate([1, 2, 3, 1]))   # True
+print(containsDuplicate([1, 2, 3, 4]))   # False
+print()
+
+#Contains Dulicate : Set Version
+def containsDuplicate(nums):
+    notebook = set()
+    for x in nums:
+        if x in notebook:
+            return True
+        notebook.add(x)
+    return False
+
+print(containsDuplicate([1, 2, 3, 1]))   # True
+print(containsDuplicate([1, 2, 3, 4]))   # False
