@@ -7,4 +7,4 @@ for i in range(len(nums)):
         total += nums[j]          
         if total > best:
             best = total
-print(best)                        
+print(best)
